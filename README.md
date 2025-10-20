@@ -1,4 +1,4 @@
-# JS Programming Guide
+# JS Programming Guide 1
 
 This website offers tutorials, guides, examples, and exercises prepared to help one learn programming with JavaScript.
 
